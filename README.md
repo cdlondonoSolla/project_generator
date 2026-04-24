@@ -1,8 +1,8 @@
-# Generador de Proyectos de Data Quality para Pipelines SAP
+# Generador de Proyectos de data para Pipelines SAP
 
 ## Descripción General
 
-Este proyecto implementa un framework de scaffolding que permite la generación automática de proyectos de data quality orientados a procesos SAP.
+Este proyecto implementa un framework de scaffolding que permite la generación automática de proyectos de data orientados a procesos SAP.
 
 El objetivo principal es eliminar la necesidad de construir pipelines de datos desde cero, proporcionando una herramienta que crea en segundos un proyecto completo, con arquitectura definida, pipeline funcional y buenas prácticas incorporadas.
 
@@ -12,7 +12,7 @@ No se trata únicamente de un conjunto de scripts, sino de una base estandarizad
 
 ## Problema que Resuelve
 
-En contextos de data quality, es común encontrar:
+En contextos de data, es común encontrar:
 
 - Estructuras de proyectos inconsistentes
 - Lógica duplicada entre implementaciones
@@ -221,14 +221,14 @@ El framework puede evolucionar hacia:
 
 Este framework es útil cuando:
 
-- Se requieren múltiples pipelines de data quality
+- Se requieren múltiples pipelines de data
 - Se busca estandarizar procesos de datos
 - Se desea escalar soluciones de análisis de datos
 - Se quiere reducir el tiempo de setup de nuevos proyectos
 
 ## Resumen
 
-Este proyecto establece una base sólida para la construcción de sistemas de data quality, permitiendo pasar de:
+Este proyecto establece una base sólida para la construcción de sistemas de data, permitiendo pasar de:
 
 - Scripts aislados → Pipelines estructurados
 - Configuración manual → Generación automática
